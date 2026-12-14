@@ -67,6 +67,7 @@ export const defaultConfig: UserConfig  = {
 		esbuild: {
 			target: 'es2020',
 		},
+	base: '/pokevoidoffline/',
 	clearScreen: false,
 	appType: "mpa",
 	build: {
