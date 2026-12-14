@@ -104,6 +104,7 @@ export default defineConfig(({mode}) => {
       ...defaultConfig.build,
       rollupOptions: {
         ...defaultConfig.build?.rollupOptions,
+		  external: ['@capgo/capacitor-updater'],
         onwarn(warning: Rollup.RollupLog, defaultHandler: (warning: string | Rollup.RollupLog) => void) {
           console.warn('Rollup warning:', warning);
 
